@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-23T21:49:16.913Z",
+  "generatedAt": "2026-11-30T22:59:37.779Z",
   "cadence": "Scheduled GitHub Pages refresh: official UFC source checks plus curated dashboard analysis.",
   "sources": [
     {
@@ -9,7 +9,7 @@
       "url": "https://www.ufc.com/events",
       "nextAction": "Compare official event listings with curated upcoming-card data.",
       "status": "ok",
-      "checkedAt": "2026-11-23T21:49:16.913Z",
+      "checkedAt": "2026-11-30T22:59:37.779Z",
       "httpStatus": 200,
       "headline": "Events",
       "summary": "UFC Events responded and exposed 8 relevant UFC signal(s) in the page text."
@@ -20,10 +20,10 @@
       "url": "https://www.ufc.com/news",
       "nextAction": "Refresh dashboard news pulse from recent official headlines.",
       "status": "ok",
-      "checkedAt": "2026-11-23T21:49:16.960Z",
+      "checkedAt": "2026-11-30T22:59:37.822Z",
       "httpStatus": 200,
       "headline": "VIDEOS, ARTICLES & GALLERIES",
-      "summary": "UFC News responded and exposed 23 relevant UFC signal(s) in the page text."
+      "summary": "UFC News responded and exposed 7 relevant UFC signal(s) in the page text."
     },
     {
       "id": "ufc-rankings",
@@ -31,7 +31,7 @@
       "url": "https://www.ufc.com/rankings",
       "nextAction": "Compare official rankings with curated ranking impact notes.",
       "status": "ok",
-      "checkedAt": "2026-11-23T21:49:16.961Z",
+      "checkedAt": "2026-11-30T22:59:37.824Z",
       "httpStatus": 200,
       "headline": "Rankings | UFC",
       "summary": "UFC Rankings responded and exposed 66 relevant UFC signal(s) in the page text."
