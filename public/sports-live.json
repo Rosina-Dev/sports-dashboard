@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T22:59:38.140Z",
+  "generatedAt": "2026-12-07T23:27:19.094Z",
   "cadence": "Weekly GitHub Actions refresh: public sports news feeds plus official event-page source checks.",
   "sources": [
     {
@@ -9,9 +9,9 @@
       "league": "MLB",
       "url": "https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/news",
       "status": "ok",
-      "checkedAt": "2026-11-30T22:59:38.140Z",
+      "checkedAt": "2026-12-07T23:27:19.095Z",
       "httpStatus": 200,
-      "headline": "Sources: Yankees, former All-Star Blackburn agree on 2-year, $12 million deal",
+      "headline": "Luis Ortiz's attorney Paul Flannery after ruling: 'We believe in Luis' innocence'",
       "summary": "MLB News returned 6 headline(s); the dashboard uses the top broad-interest item.",
       "nextAction": "Refresh baseball headlines and compare against dashboard MLB context."
     },
@@ -21,9 +21,9 @@
       "league": "NBA",
       "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news",
       "status": "ok",
-      "checkedAt": "2026-11-30T22:59:38.177Z",
+      "checkedAt": "2026-12-07T23:27:19.122Z",
       "httpStatus": 200,
-      "headline": "Sources: Wizards pres. called players soft weeks before Keefe's firing",
+      "headline": "Knicks owner Dolan visits Trump without team, gives him championship ring",
       "summary": "NBA News returned 6 headline(s); the dashboard uses the top broad-interest item.",
       "nextAction": "Refresh offseason and summer-league headline context."
     },
@@ -33,9 +33,9 @@
       "league": "NHL",
       "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/news",
       "status": "ok",
-      "checkedAt": "2026-11-30T22:59:38.178Z",
+      "checkedAt": "2026-12-07T23:27:19.123Z",
       "httpStatus": 200,
-      "headline": "Ottawa Senators vs. Nashville Predators: Game Highlights",
+      "headline": "Avalanche win 8th straight with shootout victory vs. Islanders",
       "summary": "NHL News returned 6 headline(s); the dashboard uses the top broad-interest item.",
       "nextAction": "Refresh offseason and schedule headline context."
     },
@@ -45,9 +45,9 @@
       "league": "MLS",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/news",
       "status": "ok",
-      "checkedAt": "2026-11-30T22:59:38.179Z",
+      "checkedAt": "2026-12-07T23:27:19.124Z",
       "httpStatus": 200,
-      "headline": "Every eliminated MLS team: What worked and what didn't in 2026, what needs improving in 2027?",
+      "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
       "summary": "MLS News returned 6 headline(s); the dashboard uses the top broad-interest item.",
       "nextAction": "Refresh MLS headline context and compare against dashboard standings snapshot."
     },
@@ -57,7 +57,7 @@
       "league": "FIFA",
       "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026",
       "status": "ok",
-      "checkedAt": "2026-11-30T22:59:38.180Z",
+      "checkedAt": "2026-12-07T23:27:19.125Z",
       "httpStatus": 200,
       "headline": "FIFA World Cup",
       "summary": "FIFA World Cup responded; review the official page for current details.",
@@ -69,7 +69,7 @@
       "league": "Tennis",
       "url": "https://www.wimbledon.com/en_GB/scores/schedule/index.html",
       "status": "ok",
-      "checkedAt": "2026-11-30T22:59:38.181Z",
+      "checkedAt": "2026-12-07T23:27:19.126Z",
       "httpStatus": 200,
       "headline": "Order of Play",
       "summary": "Wimbledon responded and exposed 1 schedule or event signal(s) in the page text.",
@@ -78,34 +78,34 @@
   ],
   "newsItems": [
     {
-      "title": "Sources: Yankees, former All-Star Blackburn agree on 2-year, $12 million deal",
+      "title": "Luis Ortiz's attorney Paul Flannery after ruling: 'We believe in Luis' innocence'",
       "league": "MLB",
-      "note": "The New York Yankees and veteran right-hander Paul Blackburn, 32, are in agreement on a two-year, $12 million contract, sources told ESPN on Monday, keeping him in...",
-      "url": "https://www.espn.com/mlb/story/_/id/50647972/yankees-blackburn-agree-2-year-12-million-deal"
+      "note": "Luis Ortiz's attorney Paul Flannery after ruling: 'We believe in Luis' innocence'",
+      "url": "https://www.espn.com/video/clip/_/id/50716190/believe-luis-innocence"
     },
     {
-      "title": "Sources: Dodgers, RHP Clay Holmes agree to 2-year, $34M deal",
+      "title": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
       "league": "MLB",
-      "note": "The Dodgers agreed to terms on a two-year, $34 million contract with free agent starter Clay Holmes on Monday, sources told ESPN.",
-      "url": "https://www.espn.com/mlb/story/_/id/50647808/sources-dodgers-rhp-clay-holmes-agree-2-year-34m-deal"
+      "note": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018"
     },
     {
-      "title": "Sources: Wizards pres. called players soft weeks before Keefe's firing",
+      "title": "Knicks owner Dolan visits Trump without team, gives him championship ring",
       "league": "NBA",
-      "note": "Wizards president Michael Winger called out coaches and players -- including Anthony Davis and Trae Young -- at shootaround two weeks before the team's decision to...",
-      "url": "https://www.espn.com/nba/story/_/id/50648045/wiz-pres-called-team-weeks-keefe-fired"
+      "note": "Knicks owner James Dolan is presenting President Donald Trump with a championship ring and Finals jersey at the White House. Knicks players chose not to visit.",
+      "url": "https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump"
     },
     {
-      "title": "Commissioner Adam Silver says Miami perfect host for 2028 All-Star Weekend",
+      "title": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
       "league": "NBA",
-      "note": "The NBA made what has been known for weeks official Monday with the announcement that the 2028 All-Star Game is coming to the home arena of the Heat.",
-      "url": "https://www.espn.com/nba/story/_/id/50647734/adam-silver-says-miami-perfect-host-2028-all-star-weekend"
+      "note": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
+      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018"
     },
     {
-      "title": "Ottawa Senators vs. Nashville Predators: Game Highlights",
+      "title": "Avalanche win 8th straight with shootout victory vs. Islanders",
       "league": "NHL",
-      "note": "Ottawa Senators vs. Nashville Predators: Game Highlights",
-      "url": "https://www.espn.com/video/clip/_/id/50647279/game-highlights"
+      "note": "Cale Makar's shootout tally helped the Colorado Avalanche win their eight straight game with a 2-1 victory over the Islanders.",
+      "url": "https://www.espn.com/nhl/story/_/id/50716670/avalanche-win-8th-straight-shootout-victory-vs-islanders"
     }
   ],
   "notes": [
