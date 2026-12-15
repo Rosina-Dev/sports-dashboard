@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T23:27:19.094Z",
+  "generatedAt": "2026-12-15T07:11:22.825Z",
   "cadence": "Weekly GitHub Actions refresh: public sports news feeds plus official event-page source checks.",
   "sources": [
     {
@@ -9,9 +9,9 @@
       "league": "MLB",
       "url": "https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/news",
       "status": "ok",
-      "checkedAt": "2026-12-07T23:27:19.095Z",
+      "checkedAt": "2026-12-15T07:11:22.825Z",
       "httpStatus": 200,
-      "headline": "Luis Ortiz's attorney Paul Flannery after ruling: 'We believe in Luis' innocence'",
+      "headline": "ESPN fantasy baseball rankings: 2027 category and roto leagues",
       "summary": "MLB News returned 6 headline(s); the dashboard uses the top broad-interest item.",
       "nextAction": "Refresh baseball headlines and compare against dashboard MLB context."
     },
@@ -21,9 +21,9 @@
       "league": "NBA",
       "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news",
       "status": "ok",
-      "checkedAt": "2026-12-07T23:27:19.122Z",
+      "checkedAt": "2026-12-15T07:11:22.850Z",
       "httpStatus": 200,
-      "headline": "Knicks owner Dolan visits Trump without team, gives him championship ring",
+      "headline": "Phoenix visits Detroit, looks to break road slide",
       "summary": "NBA News returned 6 headline(s); the dashboard uses the top broad-interest item.",
       "nextAction": "Refresh offseason and summer-league headline context."
     },
@@ -33,9 +33,9 @@
       "league": "NHL",
       "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/news",
       "status": "ok",
-      "checkedAt": "2026-12-07T23:27:19.123Z",
+      "checkedAt": "2026-12-15T07:11:22.851Z",
       "httpStatus": 200,
-      "headline": "Avalanche win 8th straight with shootout victory vs. Islanders",
+      "headline": "Will Smith scores twice for Sharks in 5-2 win over Canucks",
       "summary": "NHL News returned 6 headline(s); the dashboard uses the top broad-interest item.",
       "nextAction": "Refresh offseason and schedule headline context."
     },
@@ -45,9 +45,9 @@
       "league": "MLS",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/news",
       "status": "ok",
-      "checkedAt": "2026-12-07T23:27:19.124Z",
+      "checkedAt": "2026-12-15T07:11:22.852Z",
       "httpStatus": 200,
-      "headline": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+      "headline": "Garber optimistic Whitecaps stay in Vancouver; Sacramento still viable",
       "summary": "MLS News returned 6 headline(s); the dashboard uses the top broad-interest item.",
       "nextAction": "Refresh MLS headline context and compare against dashboard standings snapshot."
     },
@@ -57,7 +57,7 @@
       "league": "FIFA",
       "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026",
       "status": "ok",
-      "checkedAt": "2026-12-07T23:27:19.125Z",
+      "checkedAt": "2026-12-15T07:11:22.853Z",
       "httpStatus": 200,
       "headline": "FIFA World Cup",
       "summary": "FIFA World Cup responded; review the official page for current details.",
@@ -69,7 +69,7 @@
       "league": "Tennis",
       "url": "https://www.wimbledon.com/en_GB/scores/schedule/index.html",
       "status": "ok",
-      "checkedAt": "2026-12-07T23:27:19.126Z",
+      "checkedAt": "2026-12-15T07:11:22.854Z",
       "httpStatus": 200,
       "headline": "Order of Play",
       "summary": "Wimbledon responded and exposed 1 schedule or event signal(s) in the page text.",
@@ -78,34 +78,34 @@
   ],
   "newsItems": [
     {
-      "title": "Luis Ortiz's attorney Paul Flannery after ruling: 'We believe in Luis' innocence'",
+      "title": "ESPN fantasy baseball rankings: 2027 category and roto leagues",
       "league": "MLB",
-      "note": "Luis Ortiz's attorney Paul Flannery after ruling: 'We believe in Luis' innocence'",
-      "url": "https://www.espn.com/video/clip/_/id/50716190/believe-luis-innocence"
+      "note": "Here are Eric Karabell's rankings for ESPN head-to-head category and rotisserie leagues for the remainder of the season.",
+      "url": "https://www.espn.com/fantasy/baseball/story/_/id/35438162/fantasy-baseball-rankings-head-head-rotisserie-2027"
     },
     {
-      "title": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+      "title": "State of NL East: Best move, biggest need, who's on the rise and more",
       "league": "MLB",
-      "note": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
-      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018"
+      "note": "To kick off our weeklong state of the division series, we break down MLB's most star-studded division.",
+      "url": "https://www.espn.com/mlb/story/_/id/50753616/nl-east-state-mets-phillies-braves-marlins-nationals"
     },
     {
-      "title": "Knicks owner Dolan visits Trump without team, gives him championship ring",
+      "title": "Phoenix visits Detroit, looks to break road slide",
       "league": "NBA",
-      "note": "Knicks owner James Dolan is presenting President Donald Trump with a championship ring and Finals jersey at the White House. Knicks players chose not to visit.",
-      "url": "https://www.espn.com/nba/story/_/id/50716443/knicks-owner-james-dolan-visit-president-donald-trump"
+      "note": "Phoenix Suns (11-14, 11th in the Western Conference) vs. Detroit Pistons (15-10, fifth in the Eastern Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910119"
     },
     {
-      "title": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+      "title": "McDaniels and the Timberwolves host conference foe Los Angeles",
       "league": "NBA",
-      "note": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
-      "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018"
+      "note": "Los Angeles Lakers (19-6, second in the Western Conference) vs. Minnesota Timberwolves (20-7, third in the Western Conference)",
+      "url": "http://www.espn.com/nba/preview?gameId=401910129"
     },
     {
-      "title": "Avalanche win 8th straight with shootout victory vs. Islanders",
+      "title": "Will Smith scores twice for Sharks in 5-2 win over Canucks",
       "league": "NHL",
-      "note": "Cale Makar's shootout tally helped the Colorado Avalanche win their eight straight game with a 2-1 victory over the Islanders.",
-      "url": "https://www.espn.com/nhl/story/_/id/50716670/avalanche-win-8th-straight-shootout-victory-vs-islanders"
+      "note": "Will Smith scored twice and Ivar Stenberg and Macklin Celebrini extended their point streaks to 10 games as the San Jose Sharks beat the Vancouver Canucks 5-2 on Mo...",
+      "url": "http://www.espn.com/nhl/recap?gameId=401892930"
     }
   ],
   "notes": [
