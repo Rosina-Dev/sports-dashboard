@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T07:11:22.825Z",
+  "generatedAt": "2026-12-21T19:36:34.412Z",
   "cadence": "Weekly GitHub Actions refresh: public sports news feeds plus official event-page source checks.",
   "sources": [
     {
@@ -9,9 +9,9 @@
       "league": "MLB",
       "url": "https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/news",
       "status": "ok",
-      "checkedAt": "2026-12-15T07:11:22.825Z",
+      "checkedAt": "2026-12-21T19:36:34.412Z",
       "httpStatus": 200,
-      "headline": "ESPN fantasy baseball rankings: 2027 category and roto leagues",
+      "headline": "How Phillies, Angels and Yankees front offices are spending the lockout",
       "summary": "MLB News returned 6 headline(s); the dashboard uses the top broad-interest item.",
       "nextAction": "Refresh baseball headlines and compare against dashboard MLB context."
     },
@@ -21,9 +21,9 @@
       "league": "NBA",
       "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news",
       "status": "ok",
-      "checkedAt": "2026-12-15T07:11:22.850Z",
+      "checkedAt": "2026-12-21T19:36:34.445Z",
       "httpStatus": 200,
-      "headline": "Phoenix visits Detroit, looks to break road slide",
+      "headline": "Spurs holding Victor Wembanyama out of Monday night game vs. Bucks",
       "summary": "NBA News returned 6 headline(s); the dashboard uses the top broad-interest item.",
       "nextAction": "Refresh offseason and summer-league headline context."
     },
@@ -33,9 +33,9 @@
       "league": "NHL",
       "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/news",
       "status": "ok",
-      "checkedAt": "2026-12-15T07:11:22.851Z",
+      "checkedAt": "2026-12-21T19:36:34.446Z",
       "httpStatus": 200,
-      "headline": "Will Smith scores twice for Sharks in 5-2 win over Canucks",
+      "headline": "Fantasy hockey pickups: Add Blue Jackets for quantity, Flyers for quality",
       "summary": "NHL News returned 6 headline(s); the dashboard uses the top broad-interest item.",
       "nextAction": "Refresh offseason and schedule headline context."
     },
@@ -45,9 +45,9 @@
       "league": "MLS",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/news",
       "status": "ok",
-      "checkedAt": "2026-12-15T07:11:22.852Z",
+      "checkedAt": "2026-12-21T19:36:34.447Z",
       "httpStatus": 200,
-      "headline": "Garber optimistic Whitecaps stay in Vancouver; Sacramento still viable",
+      "headline": "The MLS season is over. Now what? Inside the first days of the offseason",
       "summary": "MLS News returned 6 headline(s); the dashboard uses the top broad-interest item.",
       "nextAction": "Refresh MLS headline context and compare against dashboard standings snapshot."
     },
@@ -57,7 +57,7 @@
       "league": "FIFA",
       "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026",
       "status": "ok",
-      "checkedAt": "2026-12-15T07:11:22.853Z",
+      "checkedAt": "2026-12-21T19:36:34.448Z",
       "httpStatus": 200,
       "headline": "FIFA World Cup",
       "summary": "FIFA World Cup responded; review the official page for current details.",
@@ -69,7 +69,7 @@
       "league": "Tennis",
       "url": "https://www.wimbledon.com/en_GB/scores/schedule/index.html",
       "status": "ok",
-      "checkedAt": "2026-12-15T07:11:22.854Z",
+      "checkedAt": "2026-12-21T19:36:34.449Z",
       "httpStatus": 200,
       "headline": "Order of Play",
       "summary": "Wimbledon responded and exposed 1 schedule or event signal(s) in the page text.",
@@ -78,34 +78,34 @@
   ],
   "newsItems": [
     {
-      "title": "ESPN fantasy baseball rankings: 2027 category and roto leagues",
+      "title": "How Phillies, Angels and Yankees front offices are spending the lockout",
       "league": "MLB",
-      "note": "Here are Eric Karabell's rankings for ESPN head-to-head category and rotisserie leagues for the remainder of the season.",
-      "url": "https://www.espn.com/fantasy/baseball/story/_/id/35438162/fantasy-baseball-rankings-head-head-rotisserie-2027"
+      "note": "Here's what 12 MLB front offices are up to with baseball shut down.",
+      "url": "https://www.espn.com/mlb/story/_/id/50819219/mlb-lockout-angels-phillies-yankees-dodgers"
     },
     {
-      "title": "State of NL East: Best move, biggest need, who's on the rise and more",
+      "title": "How Patrick Mahomes became the Chiefs' best retriever, and why teammates love it",
       "league": "MLB",
-      "note": "To kick off our weeklong state of the division series, we break down MLB's most star-studded division.",
-      "url": "https://www.espn.com/mlb/story/_/id/50753616/nl-east-state-mets-phillies-braves-marlins-nationals"
+      "note": "Over his 10 NFL seasons, Mahomes is known for having developed an innate instinct to collect the ball after the milestone moments of teammates.",
+      "url": "https://www.espn.com/nfl/story/_/id/50838948/mahomes-milestone-td-footballs-chiefs-teammates"
     },
     {
-      "title": "Phoenix visits Detroit, looks to break road slide",
+      "title": "Spurs holding Victor Wembanyama out of Monday night game vs. Bucks",
       "league": "NBA",
-      "note": "Phoenix Suns (11-14, 11th in the Western Conference) vs. Detroit Pistons (15-10, fifth in the Eastern Conference)",
-      "url": "http://www.espn.com/nba/preview?gameId=401910119"
+      "note": "Victor Wembanyama won't play for the Spurs in their Monday night game against the Bucks.",
+      "url": "https://www.espn.com/nba/story/_/id/50850222/spurs-holding-victor-wembanyama-vs-bucks-monday"
     },
     {
-      "title": "McDaniels and the Timberwolves host conference foe Los Angeles",
+      "title": "Fantasy adds, NBA bets to make for Monday: Bets to make on LeMelo Ball and LeBron James",
       "league": "NBA",
-      "note": "Los Angeles Lakers (19-6, second in the Western Conference) vs. Minnesota Timberwolves (20-7, third in the Western Conference)",
-      "url": "http://www.espn.com/nba/preview?gameId=401910129"
+      "note": "Andre Snellings breaks down Monday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50849542/fantasy-basketball-tips-nba-betting-picks-today"
     },
     {
-      "title": "Will Smith scores twice for Sharks in 5-2 win over Canucks",
+      "title": "Fantasy hockey pickups: Add Blue Jackets for quantity, Flyers for quality",
       "league": "NHL",
-      "note": "Will Smith scored twice and Ivar Stenberg and Macklin Celebrini extended their point streaks to 10 games as the San Jose Sharks beat the Vancouver Canucks 5-2 on Mo...",
-      "url": "http://www.espn.com/nhl/recap?gameId=401892930"
+      "note": "Begin your fantasy hockey week with forwards, defensemen, goalies and streamers to add to your lineup.",
+      "url": "https://www.espn.com/fantasy/hockey/story/_/id/50849421/fantasy-hockey-picks-forwards-defense-goalies-streamers"
     }
   ],
   "notes": [
