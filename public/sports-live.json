@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T19:36:34.412Z",
+  "generatedAt": "2026-12-28T20:27:46.747Z",
   "cadence": "Weekly GitHub Actions refresh: public sports news feeds plus official event-page source checks.",
   "sources": [
     {
@@ -9,9 +9,9 @@
       "league": "MLB",
       "url": "https://site.api.espn.com/apis/site/v2/sports/baseball/mlb/news",
       "status": "ok",
-      "checkedAt": "2026-12-21T19:36:34.412Z",
+      "checkedAt": "2026-12-28T20:27:46.747Z",
       "httpStatus": 200,
-      "headline": "How Phillies, Angels and Yankees front offices are spending the lockout",
+      "headline": "2027 MLB predictions: One stat to make or break every AL team",
       "summary": "MLB News returned 6 headline(s); the dashboard uses the top broad-interest item.",
       "nextAction": "Refresh baseball headlines and compare against dashboard MLB context."
     },
@@ -21,9 +21,9 @@
       "league": "NBA",
       "url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/news",
       "status": "ok",
-      "checkedAt": "2026-12-21T19:36:34.445Z",
+      "checkedAt": "2026-12-28T20:27:46.783Z",
       "httpStatus": 200,
-      "headline": "Spurs holding Victor Wembanyama out of Monday night game vs. Bucks",
+      "headline": "Sources: Nuggets granting veteran DeMar DeRozan his release",
       "summary": "NBA News returned 6 headline(s); the dashboard uses the top broad-interest item.",
       "nextAction": "Refresh offseason and summer-league headline context."
     },
@@ -33,9 +33,9 @@
       "league": "NHL",
       "url": "https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/news",
       "status": "ok",
-      "checkedAt": "2026-12-21T19:36:34.446Z",
+      "checkedAt": "2026-12-28T20:27:46.784Z",
       "httpStatus": 200,
-      "headline": "Fantasy hockey pickups: Add Blue Jackets for quantity, Flyers for quality",
+      "headline": "Fantasy hockey pickups: Check your league for Eberle, Stenberg ahead of busy week",
       "summary": "NHL News returned 6 headline(s); the dashboard uses the top broad-interest item.",
       "nextAction": "Refresh offseason and schedule headline context."
     },
@@ -45,9 +45,9 @@
       "league": "MLS",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/usa.1/news",
       "status": "ok",
-      "checkedAt": "2026-12-21T19:36:34.447Z",
+      "checkedAt": "2026-12-28T20:27:46.786Z",
       "httpStatus": 200,
-      "headline": "The MLS season is over. Now what? Inside the first days of the offseason",
+      "headline": "From Vancouver's glory to Messi's MVP three-peat: 2026 MLS season in review",
       "summary": "MLS News returned 6 headline(s); the dashboard uses the top broad-interest item.",
       "nextAction": "Refresh MLS headline context and compare against dashboard standings snapshot."
     },
@@ -57,7 +57,7 @@
       "league": "FIFA",
       "url": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026",
       "status": "ok",
-      "checkedAt": "2026-12-21T19:36:34.448Z",
+      "checkedAt": "2026-12-28T20:27:46.786Z",
       "httpStatus": 200,
       "headline": "FIFA World Cup",
       "summary": "FIFA World Cup responded; review the official page for current details.",
@@ -69,7 +69,7 @@
       "league": "Tennis",
       "url": "https://www.wimbledon.com/en_GB/scores/schedule/index.html",
       "status": "ok",
-      "checkedAt": "2026-12-21T19:36:34.449Z",
+      "checkedAt": "2026-12-28T20:27:46.787Z",
       "httpStatus": 200,
       "headline": "Order of Play",
       "summary": "Wimbledon responded and exposed 1 schedule or event signal(s) in the page text.",
@@ -78,34 +78,34 @@
   ],
   "newsItems": [
     {
-      "title": "How Phillies, Angels and Yankees front offices are spending the lockout",
+      "title": "2027 MLB predictions: One stat to make or break every AL team",
       "league": "MLB",
-      "note": "Here's what 12 MLB front offices are up to with baseball shut down.",
-      "url": "https://www.espn.com/mlb/story/_/id/50819219/mlb-lockout-angels-phillies-yankees-dodgers"
+      "note": "Here are the numbers that could define your favorite American League squad in the new year.",
+      "url": "https://www.espn.com/mlb/story/_/id/50867814/american-league-2027-stat-make-break"
     },
     {
-      "title": "How Patrick Mahomes became the Chiefs' best retriever, and why teammates love it",
+      "title": "Pirates ace Paul Skenes, Livvy Dunne announce engagement with joint Instagram post",
       "league": "MLB",
-      "note": "Over his 10 NFL seasons, Mahomes is known for having developed an innate instinct to collect the ball after the milestone moments of teammates.",
-      "url": "https://www.espn.com/nfl/story/_/id/50838948/mahomes-milestone-td-footballs-chiefs-teammates"
+      "note": "The Pirates ace and former LSU gymnast shared photos of Skenes' proposal last week.",
+      "url": "https://www.espn.com/mlb/story/_/id/50892569/paul-skenes-livvy-dunne-engagement"
     },
     {
-      "title": "Spurs holding Victor Wembanyama out of Monday night game vs. Bucks",
+      "title": "Sources: Nuggets granting veteran DeMar DeRozan his release",
       "league": "NBA",
-      "note": "Victor Wembanyama won't play for the Spurs in their Monday night game against the Bucks.",
-      "url": "https://www.espn.com/nba/story/_/id/50850222/spurs-holding-victor-wembanyama-vs-bucks-monday"
+      "note": "The Nuggets are granting veteran wing DeMar DeRozan his release, league sources told ESPN's Shams Charania, ending the partnership less than halfway through DeRozan...",
+      "url": "https://www.espn.com/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release"
     },
     {
-      "title": "Fantasy adds, NBA bets to make for Monday: Bets to make on LeMelo Ball and LeBron James",
+      "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
       "league": "NBA",
-      "note": "Andre Snellings breaks down Monday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
-      "url": "https://www.espn.com/fantasy/basketball/story/_/id/50849542/fantasy-basketball-tips-nba-betting-picks-today"
+      "note": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
+      "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals"
     },
     {
-      "title": "Fantasy hockey pickups: Add Blue Jackets for quantity, Flyers for quality",
+      "title": "Fantasy hockey pickups: Check your league for Eberle, Stenberg ahead of busy week",
       "league": "NHL",
       "note": "Begin your fantasy hockey week with forwards, defensemen, goalies and streamers to add to your lineup.",
-      "url": "https://www.espn.com/fantasy/hockey/story/_/id/50849421/fantasy-hockey-picks-forwards-defense-goalies-streamers"
+      "url": "https://www.espn.com/fantasy/hockey/story/_/id/50901677/fantasy-hockey-picks-forwards-defense-goalies-streamers"
     }
   ],
   "notes": [
